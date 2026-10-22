@@ -77,7 +77,7 @@
 <main>
   <header>
     <h1>마주마음 개인정보처리방침</h1>
-    <p class="meta">운영자: Dailmi · 앱: 마주마음(Majumaum) · Android 패키지: <code>com.dailmi.majumaum</code><br>시행일: 2026년 10월 1일 · 최종 수정일: 2026년 10월 13일</p>
+    <p class="meta">운영자: Dailmi · 앱: 마주마음(Majumaum) · Android 패키지: <code>com.dailmi.majumaum</code><br>시행일: 2026년 10월 1일 · 최종 수정일: 2026년 10월 22일</p>
     <nav class="languages" aria-label="언어 선택"><a href="#korean">한국어</a><a href="#english">English</a></nav>
   </header>
 
@@ -106,7 +106,8 @@
           <tr><td>커플 연결·초대</td><td>두 사용자의 UID와 별명, 연결 상태·시각, 원문 초대 코드의 비밀값 결합 해시, 초대 생성자, 만료·사용 시각과 시도 횟수</td><td>정확히 두 사람 연결, 24시간·1회용 초대 검증과 재연결 제어</td><td>초대 생성·입력 때 처리. 공유 기능 이용 시 필요</td></tr>
           <tr><td>오늘의 한마디</td><td>작성자 UID와 별명, 날짜, 최대 25자의 문구, 생성·수정 시각</td><td>연결된 두 사람이 하루 한 문장씩 공유하고 홈에서 확인</td><td>사용자가 작성·수정. 공유 기능 이용 시 선택</td></tr>
           <tr><td>오늘의 우리 사진</td><td>사용자가 선택·촬영한 사진, 작성자 UID와 별명, 날짜, 저장 경로, 생성·수정 시각과 상대의 단일 마음 반응</td><td>연결된 두 사람이 하루 한 장의 사진을 공유하고 `우리의 순간` 및 선택한 홈 위젯에서 확인</td><td>사용자가 카메라 또는 시스템 사진 선택기로 선택 전송. 공유 기능 이용 시 선택. 업로드 전에 JPEG로 재인코딩해 EXIF·위치 메타데이터를 제거하고 긴 변 1920px·5MB 이하로 제한</td></tr>
-          <tr><td>마음카드·응답</td><td>발신·수신자 UID와 별명, 카드 문구, 발신자가 정한 최대 3개 답변 버튼과 수신자의 선택, 생성·공개·응답 시각. 기존 카드의 후보·대체 날짜와 응답 상태</td><td>마음카드 전달, 긁어보기 화면과 응답 제공</td><td>사용자가 작성·응답. 공유 기능 이용 시 선택</td></tr>
+          <tr><td>마음카드·응답</td><td>발신·수신자 UID와 별명, 카드 문구, 배경 종류, 선택한 배경 사진과 저장 경로, 발신자가 정한 최대 3개 답변 버튼과 수신자의 선택, 생성·공개·응답 시각. 기존 카드의 후보·대체 날짜와 응답 상태</td><td>마음카드 전달, 긁어보기 화면과 응답 제공</td><td>사용자가 작성·응답. 사진은 선택 사항이며 업로드 전에 EXIF·위치 메타데이터를 제거하고 긴 변 1920px·5MB 이하 JPEG로 처리. 다음 날에도 유지되며 우리의 순간에는 자동 추가하지 않음</td></tr>
+          <tr><td>연애 시작일</td><td>선택 입력한 시작 날짜, 수정자 UID와 수정 시각</td><td>연결된 두 사람에게 함께한 날짜 카운트와 자동 기념일 표시</td><td>사용자가 선택 등록·수정·삭제. 시작한 날을 1일째로 세며 한국 날짜 기준으로 계산</td></tr>
           <tr><td>공유 일정·기념일·준비</td><td>일정 제목, 날짜·시각, 사용자가 직접 입력한 장소 문구, 메모, 상태, 작성자, 기념일 이름·기준 날짜·메모, 준비 항목·담당자·완료 여부와 관련 시각</td><td>합의형 공유 캘린더, 매년 반복 기념일과 준비 체크리스트 제공</td><td>사용자가 작성·수정. 공유 기능 이용 시 선택. 기기 위치정보는 수집하지 않음</td></tr>
           <tr><td>안전 설정</td><td>마음카드 수신 중지 여부, 차단한 사용자 UID와 당시 별명, 연결 해제·삭제 예약 시각</td><td>수신 제어, 차단과 연결 종료, 공유 데이터 삭제</td><td>사용자의 설정·차단·연결 해제 동작으로 수집</td></tr>
           <tr><td>푸시·앱 무결성</td><td>FCM 등록 토큰과 Firebase 설치 식별자, 플랫폼(Android), App Check 토큰과 Play Integrity 검증 자료</td><td>일반 문구 푸시 전달, 위조 앱·비정상 요청 방지</td><td>로그인 뒤 자동 처리. 알림 표시 권한은 사용자가 Android 설정에서 거부·변경 가능</td></tr>
@@ -273,7 +274,8 @@
         <li><strong>Connection and invitations:</strong> both users’ UIDs and nicknames, connection state and timestamps, a secret-peppered hash of the invitation code, creator, expiry, use time, and attempt count. The raw invitation code is not stored.</li>
         <li><strong>Daily messages:</strong> author UID and nickname, date, message of up to 25 characters, and creation and update timestamps.</li>
         <li><strong>Today Together photos:</strong> a photo you select or capture, author UID and nickname, date, storage path, creation and update timestamps, and the partner’s single heart reaction. Before upload, the app re-encodes the image as JPEG, removes EXIF and location metadata, and limits it to a 1,920-pixel long edge and 5 MB.</li>
-        <li><strong>Heart cards and responses:</strong> sender and recipient identifiers and names, message, up to three sender-defined response buttons, the recipient’s selection, reveal and response status, and relevant timestamps. Legacy cards may retain proposed or alternative dates and their response status.</li>
+        <li><strong>Heart cards and responses:</strong> sender and recipient identifiers and names, message, background theme, optional background photo and storage path, up to three sender-defined response buttons, the recipient’s selection, reveal and response status, and relevant timestamps. Optional photos are stripped of EXIF and location metadata and limited to a 1,920-pixel long edge and 5 MB JPEG before upload. They do not expire the next day and are not automatically added to Moments. Legacy cards may retain proposed or alternative dates and their response status.</li>
+        <li><strong>Relationship start date:</strong> an optional date, the updating user's UID and update timestamp, used for a shared day counter and automatic anniversaries. The start date counts as day one and dates follow Korean time. Either connected partner can update or remove it.</li>
         <li><strong>Shared calendar, anniversaries, and preparation:</strong> event title, date and time, text location entered by a user, note, status, creator, anniversary title, reference date and note, and checklist content, assignee, completion status, and timestamps. Majumaum does not collect device geolocation.</li>
         <li><strong>Safety settings:</strong> reception pause, blocked user ID and nickname, disconnection status, and scheduled deletion time.</li>
         <li><strong>Push and integrity:</strong> FCM token, Firebase installation ID, Android platform, App Check tokens, and Play Integrity attestation material.</li>
