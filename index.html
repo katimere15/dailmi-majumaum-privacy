@@ -92,7 +92,7 @@
   <section id="v2">
     <h2>V2 기능과 이전 기록 안내</h2>
     <p>이 방침은 현재 마음·배려·기억·더보기 기능과 보존 중인 이전 기록을 함께 설명합니다. 이전 버전 전용 기능의 기록 설명은 현재 앱에서 그 기능을 새로 제공한다는 뜻이 아닙니다.</p>
-    <p>V2는 마음·배려·기억·더보기으로 구성합니다. 새 마음카드는 최대 50자의 글과 선택 사진 한 장을 공유하며, 배려는 제목·본문·종이색·즐겨찾기·작성 및 수정 시각을 기기에 저장하는 개인 메모입니다. 기억에서는 날짜·시간별 다이어리, 댓글과 기념일을 공유합니다. 최근 기록을 타임라인에서 보고 달력으로 지난 기록을 찾을 수 있습니다. 생년월일 입력은 선택이며 공개를 선택한 생일 월·일만 현재 연결된 상대에게 표시합니다.</p>
+    <p>V2는 마음·배려·기억·더보기로 구성합니다. 새 마음카드는 최대 50자의 글과 선택 사진 한 장을 공유하며, 배려는 제목·본문·종이색·즐겨찾기·작성 및 수정 시각을 기기에 저장하는 개인 메모입니다. 기억에서는 날짜·시간별 다이어리, 댓글과 기념일을 공유합니다. 최근 기록을 타임라인에서 보고 달력으로 지난 기록을 찾을 수 있습니다. 생년월일 입력은 선택이며 공개를 선택한 생일 월·일만 현재 연결된 상대에게 표시합니다.</p>
     <p>마음카드 사진은 시스템 사진 선택기에서 고르거나 카메라 앱으로 직접 촬영할 수 있습니다. 선택·촬영한 사진은 기기에서 자르기를 거쳐 첨부하며, 보내기를 누를 때 연결된 상대와 공유합니다. 전송 전에 EXIF·위치 메타데이터를 제거하고 크기를 제한합니다. 촬영·선택을 취소하면 새 사진을 공유하지 않습니다.</p>
     <p>V2에는 새 약속·날짜 조율·답장 마음카드·마음카드 꾸미기와 개인 배려 메모의 새 반복 알림 설정을 제공하지 않습니다. 아래의 오늘의 우리·이전 답변·일정·준비·디자인 관련 설명은 구버전 및 보존된 기존 데이터의 처리에도 적용됩니다. V2 화면 개편이 기존 서버 기록의 일괄 삭제를 의미하지 않습니다.</p>
   </section>
@@ -197,7 +197,7 @@
           <tr><td>프로필·안전 설정·서버 기기 토큰</td><td>계정 삭제 때까지. 차단 목록은 사용자가 차단을 해제하거나 계정을 삭제할 때까지</td><td>Firestore 문서와 하위 기기 문서 삭제</td></tr>
           <tr><td>활성 커플 연결, 오늘의 한마디, 오늘의 우리 사진·반응, 마음카드, 공유 일정·기념일·체크리스트</td><td>연결 해제·차단·계정 삭제 시 접근을 즉시 차단하고 7일간 삭제 대기 후 운영 데이터베이스와 파일 저장소에서 삭제. 사진 작성자가 개별 삭제하면 두 사람에게서 삭제</td><td>예약 서버 작업으로 커플 문서와 하위 공유 문서를 재귀 삭제하고 사진 파일 삭제</td></tr>
           <tr><td>초대 기록</td><td>초대 코드는 24시간 또는 1회 사용 뒤 더 이상 사용할 수 없음. 만료된 초대 레코드는 매시간 실행되는 예약 작업에서 순차 삭제. 새 코드 발급 시 이전 대기 코드는 즉시 무효화·삭제될 수 있음</td><td>만료 정리·재발급·계정 삭제 시 해당 초대 문서 삭제. 예약 작업 지연이나 처리량에 따라 정리 시점이 늦어질 수 있음. 원문 대신 비밀값을 결합한 해시만 저장</td></tr>
-          <tr><td>기기 내 개인 배려카드·공유 캐시·온보딩 상태</td><td>사용자가 개별 삭제, 연결 해제, 계정 삭제 또는 앱 데이터 삭제·앱 제거를 할 때까지. Android 백업에 남은 사본은 백업 제공자의 정책을 따름</td><td>앱 전용 저장소의 값과 예약 알림 삭제</td></tr>
+          <tr><td>기기 내 개인 배려 메모·공유 캐시·온보딩 상태</td><td>개인 메모는 사용자의 개별 삭제, 계정 삭제, 앱 데이터 삭제 또는 앱 제거 때까지 보관하며 로그아웃·연결 해제만으로 삭제하지 않음. 공유 캐시는 연결 해제·차단·계정 삭제 시 정리. Android 백업에 남은 사본은 백업 제공자의 정책을 따름</td><td>해당 앱 전용 저장소의 값과 관련 예약 알림 삭제</td></tr>
           <tr><td>내보내기 임시 ZIP</td><td>공유 메뉴 호출을 위해 앱 캐시에 생성되며 운영체제 또는 앱 캐시 정리 때까지 남을 수 있음. 사용자가 외부에 저장·전송한 사본은 선택한 위치에 남음</td><td>운영체제 캐시 정리 또는 사용자가 저장·공유 위치에서 직접 삭제</td></tr>
           <tr><td>이메일 문의</td><td>문의 해결 후 90일 이내. 보안·분쟁 처리 또는 법령상 의무가 있으면 필요한 기간</td><td>메일과 첨부 자료 삭제</td></tr>
           <tr><td>Firebase 제공자 로그·인증·설치 식별자</td><td>제6조와 <a href="https://firebase.google.com/support/privacy?hl=ko">Firebase 개인정보 보호 및 보안 안내</a>의 서비스별 기간</td><td>Google의 운영·백업 시스템 삭제 절차</td></tr>
@@ -358,7 +358,7 @@
         <li>Profile, safety settings, and registered device tokens are kept until account deletion. Block records remain until you unblock the user or delete the account.</li>
         <li>Active couple data, daily messages, Today Together photos and reactions, heart cards, events, anniversaries, and checklists become inaccessible immediately after disconnection, blocking, or account deletion and are deleted from the active database and file storage after seven days. A sender may delete an individual photo for both users.</li>
         <li>An invitation becomes unusable after 24 hours or one use. An hourly scheduled job deletes expired invitation records in batches. Reissuing a code may immediately invalidate and delete the previous pending invitation; account deletion also removes invitations created by that user. Cleanup can be delayed by scheduling or processing volume. Only a secret-peppered hash, not the raw code, is stored.</li>
-        <li>Local data remains until you delete an item, disconnect where applicable, delete the account or app data, or uninstall. Backup copies follow the backup provider’s policy.</li>
+        <li>Private Care notes remain until you delete the item, account or app data, or uninstall; signing out or disconnecting alone does not delete them. Shared caches are cleared on disconnection, blocking or account deletion. Backup copies follow the backup provider’s policy.</li>
         <li>An unencrypted export ZIP is created in app cache and may remain until the operating system or app cache removes it. Copies saved or sent elsewhere remain under your control and the selected provider’s policy.</li>
         <li>Support correspondence is deleted within 90 days after resolution unless a longer period is needed for security, disputes, or law.</li>
         <li>Firebase provider data follows the service-specific periods in <a href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</li>
